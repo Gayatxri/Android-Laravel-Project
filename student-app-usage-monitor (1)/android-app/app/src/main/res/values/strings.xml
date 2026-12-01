@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Usage Monitor</string>
+    <string name="title_header">Exam &amp; Lab App Usage Monitor</string>
+    <string name="consent_title">Privacy &amp; Consent Notice</string>
+    <string name="consent_body">This app records only which apps are opened on your device and their timestamps every 15 minutes for academic session verification.\n\n• Only your College Register Number is used to identify your logs.\n• Phone numbers, contacts, messages, screen content, and passwords are NEVER collected.\n• By tapping Agree &amp; Save, you consent to background app usage logging while enrolled.</string>
+    <string name="register_number_hint">College Register Number (e.g. 22CS101)</string>
+    <string name="btn_agree_save">Agree &amp; Save</string>
+    <string name="btn_open_usage_settings">Grant Usage Access</string>
+    <string name="usage_access_label">Usage Access Permission</string>
+    <string name="usage_access_granted">Granted — Background sync active</string>
+    <string name="usage_access_denied">Not Granted — Tap below to enable</string>
+    <string name="sync_status_none">Last Sync: Not synced yet</string>
+    <string name="error_register_empty">Please enter your College Register Number.</string>
+    <string name="msg_saved_grant_permission">Saved. Please enable Usage Access for Student Usage Monitor.</string>
+    <string name="msg_saved_and_scheduled">Consent saved. Background monitoring is scheduled every 15 minutes.</string>
+</resources>
